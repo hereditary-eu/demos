@@ -10,17 +10,17 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/starlight": "^0.41.7",
+    "@astrojs/starlight": "^0.43.2",
     "@astropub/md": "^1.0.0",
-    "astro": "^7.2.3",
-    "katex": "^0.18.4",
-    "marked": "^18.0.10",
-    "marked-base-url": "^1.1.10",
-    "marked-katex-extension": "^5.1.11",
-    "sharp": "^0.35.3"
+    "astro": "^7.4.13",
+    "katex": "^0.19.1",
+    "marked": "^18.3.0",
+    "marked-base-url": "^1.1.11",
+    "marked-katex-extension": "^5.1.13",
+    "sharp": "^0.35.5"
   },
   "devDependencies": {
-    "sass-embedded": "^1.102.0"
+    "sass-embedded": "^1.108.2"
   },
   "prettier": {
     "printWidth": 120
